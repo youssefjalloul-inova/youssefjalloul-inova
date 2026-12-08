@@ -57,6 +57,18 @@ Keep hundreds of Claude skills and carry only one. A small router skill loads th
 Bring your own API key into Claude Desktop. Claude plans and reviews, while Kimi, OpenAI or any model on your key does the bulk work on your own credits.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/youssefjalloul-inova/yj-open-tools/tree/main/token-map"><img src="assets/token-map.jpg" alt="Token Map"></a>
+<b><a href="https://github.com/youssefjalloul-inova/yj-open-tools/tree/main/token-map">Token Map</a></b> <sub>(open source)</sub><br>
+See where your Claude tokens go, on every API key and on your Claude plan, by project, builder and part of Claude. An interactive dashboard finds the waste and gives you prompts that fix it.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/youssefjalloul-inova/yj-open-tools"><img src="assets/yj-open-tools.jpg" alt="YJ Open Tools"></a>
+<b><a href="https://github.com/youssefjalloul-inova/yj-open-tools">YJ Open Tools</a></b><br>
+Every tool I build for my own work and share for free: extensions, skills and plugins that get more out of Claude.
+</td>
+</tr>
 </table>
 
 ## What I do
